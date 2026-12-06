@@ -21,7 +21,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Varela+Round&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>try{var t=JSON.parse(localStorage.getItem('noya-kit:theme'));if(!t&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light')}catch(e){}</script>
 <style>
 :root{--peach:#FFE6DE;--lav:#E8E4FF;--mint:#D9F3E7;--rose:#FBD5E0;--sun:#FFF1C9;--sky:#DDF1FA;--coral:#E36E57;--purple:#6F60F0;--deep:#5548C8;--ink:#2C2668;--muted:#6B5D7A;--card:rgba(255,255,255,.78);--surface:#fff;--surface2:#FBFAFF;--line:rgba(179,169,250,.5);--glass:rgba(255,255,255,.7);--shadow:0 18px 50px rgba(85,72,200,.13);
@@ -327,6 +327,7 @@ html,body{max-width:100%;overflow-x:hidden;overflow-x:clip;overscroll-behavior-x
 :where(h1,h2,h3,h4,p,li,a,span,td,th,label,button){overflow-wrap:break-word}
 @media (pointer:coarse){input,select,textarea{font-size:max(16px,1em)}}
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -949,5 +950,6 @@ applyLang();spin();
 <script src="noya-kit.js" data-theme-btn="#themeBtn" defer></script>
   <script src="faq.js" defer></script>
   <script src="noya-app.js" data-sw="sw.js" data-repo="https://github.com/NoyaAdivi/LeakLens" data-replace="#faq" data-scroll="off" defer></script>
+<script src="theme.js" defer></script>
 </body>
 </html>

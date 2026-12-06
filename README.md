@@ -4,6 +4,8 @@
 
 <p align="center"><a href="README.he.md"><img src="docs/readme/lang-he.svg" height="44" alt="לגרסה בעברית"></a></p>
 
+<p align="center" id="sk-design"><b>🎨 <a href="docs/theme.css">Its own design</a>:</b> a safe vault: mint, slate blue and lemon, a padlock that snaps shut, hash letters streaming past, a strength meter and a shield.<br>The top bar keeps one quiet <b>⚙️ Settings</b> menu (language, dark mode) and never shifts.</p>
+
 <p align="center">
   <a href="https://noyaadivi.github.io/LeakLens/"><img src="https://img.shields.io/badge/Live_playground-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="Live playground"></a>
   <a href="#-api-at-a-glance"><img src="https://img.shields.io/badge/API_endpoints-D9F3E7?style=for-the-badge&logo=fastapi&logoColor=1F7350" alt="API endpoints"></a>

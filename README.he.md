@@ -6,6 +6,8 @@
 
 <p align="center"><a href="README.md"><img src="docs/readme/lang-en.svg" height="44" alt="English version"></a></p>
 
+<p align="center" id="sk-design"><b>🎨 <a href="docs/theme.css">עיצוב משלו</a>:</b> כספת בטוחה: מנטה, כחול צפחה ולימון, מנעול שננעל, אותיות hash שחולפות, מד חוזק ומגן.<br>בסרגל העליון יש תפריט <b>⚙️ הגדרות</b> אחד ושקט (שפה, מצב כהה), והוא לא זז.</p>
+
 <p align="center">
   <a href="https://noyaadivi.github.io/LeakLens/?lang=he"><img src="https://img.shields.io/badge/%D7%9C%D7%A0%D7%A1%D7%95%D7%AA_%D7%91%D7%93%D7%A4%D7%93%D7%A4%D7%9F-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="לנסות בדפדפן"></a>
   <a href="#-api-at-a-glance"><img src="https://img.shields.io/badge/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%94%D6%BEAPI-D9F3E7?style=for-the-badge&logo=fastapi&logoColor=1F7350" alt="נקודות ה־API"></a>

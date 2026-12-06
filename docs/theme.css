@@ -1,0 +1,71 @@
+/* =====================================================================
+   LeakLens · "Safe vault" design
+   Mint, slate blue and lemon: a padlock that snaps shut, hash letters that
+   stream past (only the first five ever leave the device), a strength
+   meter that fills and a shield that lights up.
+   ===================================================================== */
+:root{
+  --sk-paper:#ffffff; --sk-ink:#17283a; --sk-line:#d6e9e2; --sk-soft:#eef7f3; --sk-accent:#127a5a; --sk-shadow:rgba(20,50,50,.12);
+  --sk-display:"Rubik Glitch","Rubik",system-ui,sans-serif; --sk-body:"IBM Plex Sans Hebrew","Rubik",system-ui,sans-serif; --lk-mono:"Cousine",ui-monospace,monospace;
+  --lk-mint:#c9f0de; --lk-mint-d:#127a5a; --lk-slate:#d9e3f6; --lk-slate-d:#34558f; --lk-lemon:#fff0a8; --lk-lemon-d:#8a6d00;
+  --peach:#fff3c7; --lav:#dde6f8; --mint:#d3f2e4; --rose:#fde3e3; --sun:#fff1c2; --sky:#dcebf7; --coral:#c2793a; --purple:#34558f; --deep:#244581; --ink:#17283a; --muted:#56657a; --line:rgba(52,85,143,.22);
+}
+html[data-theme="dark"]{
+  --sk-paper:#152230; --sk-ink:#e8f1f8; --sk-line:#253a4b; --sk-soft:#1a2b3a; --sk-accent:#7fe0bb;
+  --lk-mint:#183c30; --lk-mint-d:#7fe0bb; --lk-slate:#203152; --lk-slate-d:#a9c3ff; --lk-lemon:#4a4018; --lk-lemon-d:#ffe27a;
+  --deep:#a9c3ff; --ink:#e8f1f8; --muted:#a8b8c8;
+}
+body{ background:radial-gradient(900px 600px at 100% 0,#d8f3e6 0,transparent 60%),radial-gradient(800px 600px at 0 100%,#e1e8fa 0,transparent 60%),#f5faf8!important; background-attachment:fixed!important; font-family:var(--sk-body)!important }
+html[data-theme="dark"] body{ background:radial-gradient(900px 600px at 100% 0,#12352a 0,transparent 60%),radial-gradient(800px 600px at 0 100%,#1a2547 0,transparent 60%),#0e1720!important }
+.blobs{ display:none!important }
+h1{ font-family:var(--sk-display)!important; font-weight:400!important }
+h2,h3,.brand,.btn,.eyebrow,summary,.big{ font-family:var(--sk-body)!important; font-weight:700 }
+h1 .grad,.brand b{ background:none!important; -webkit-text-fill-color:currentColor!important; color:var(--lk-mint-d)!important }
+nav{ background:var(--sk-paper)!important; backdrop-filter:none!important; border-bottom:1.5px solid var(--sk-line)!important }
+.pill{ background:var(--sk-paper)!important; border:1.5px solid var(--sk-line)!important; color:var(--sk-ink)!important }
+.pill:hover,.btn:hover,.card:hover,.brand:hover img{ transform:none!important }
+.sk-scene{ height:150px; margin:18px 0 0; max-width:440px }
+.lk-shackle{ animation:lk-shut 5s cubic-bezier(.5,0,.3,1.4) infinite } @keyframes lk-shut{ 0%,20%{ transform:translateY(-14px) } 34%,90%{ transform:translateY(0) } 100%{ transform:translateY(-14px) } }
+.lk-lock{ transform-origin:70px 130px; animation:lk-shake 5s ease infinite } @keyframes lk-shake{ 0%,33%,40%,100%{ transform:rotate(0) } 35%{ transform:rotate(-5deg) } 37%{ transform:rotate(4deg) } }
+.lh{ animation:lk-hash 5s ease infinite } .lh.h2{ animation-delay:.25s } .lh.h3{ animation-delay:.5s } .lh.h4{ animation-delay:.75s; animation-name:lk-hash-go }
+@keyframes lk-hash{ 0%,10%{ opacity:0; transform:translateY(-10px) } 20%,80%{ opacity:1; transform:none } 100%{ opacity:0 } }
+@keyframes lk-hash-go{ 0%,10%{ opacity:0 } 20%,50%{ opacity:1; transform:none } 70%,100%{ opacity:0; transform:translateY(-24px) } }
+.lk-dots circle{ animation:lk-dot 5s ease infinite } .lk-dots circle:nth-child(2){ animation-delay:.1s } .lk-dots circle:nth-child(3){ animation-delay:.2s } .lk-dots circle:nth-child(4){ animation-delay:.3s } .lk-dots circle:nth-child(5){ animation-delay:.4s } .lk-dots circle:nth-child(6){ animation-delay:.5s }
+@keyframes lk-dot{ 0%,8%{ opacity:0 } 14%,90%{ opacity:1 } 100%{ opacity:0 } }
+.lk-fill{ transform-box:fill-box; transform-origin:right; animation:lk-fill 5s ease infinite } html[dir=ltr] .lk-fill{ transform-origin:left }
+@keyframes lk-fill{ 0%,15%{ transform:scaleX(.05); fill:#e5484d } 50%{ fill:var(--lk-lemon-d) } 70%,92%{ transform:scaleX(1); fill:var(--lk-mint-d) } 100%{ transform:scaleX(.05) } }
+.lk-shield{ transform-box:fill-box; transform-origin:center; animation:lk-sh 5s ease infinite } @keyframes lk-sh{ 0%,65%{ transform:scale(0) } 74%{ transform:scale(1.2) } 80%,94%{ transform:scale(1) } 100%{ transform:scale(0) } }
+.card,.lenscard{ background:var(--sk-paper)!important; border:2px solid var(--sk-line)!important; border-radius:22px!important; box-shadow:0 16px 28px -22px rgba(20,50,50,.45)!important }
+.btn{ border-radius:14px!important }
+.btn:not(.soft):not(.sm){ background:var(--lk-mint)!important; color:var(--lk-mint-d)!important; border:2px solid color-mix(in srgb,var(--lk-mint-d) 40%,transparent)!important; box-shadow:0 3px 0 color-mix(in srgb,var(--lk-mint-d) 35%,transparent)!important }
+
+/* ---------- fonts: soft and round (Varela Round for titles, Rubik for text) ---------- */
+:root{ --sk-display:"Varela Round","Rubik",system-ui,sans-serif; --sk-body:"Rubik",system-ui,sans-serif; --gr-mono:"Rubik",system-ui,sans-serif; --lk-mono:"Rubik",system-ui,sans-serif;
+  --font:"Rubik",system-ui,sans-serif; --font-display:"Varela Round","Rubik",sans-serif; --font-ui:"Rubik",system-ui,sans-serif; --font-body:"Rubik",system-ui,sans-serif }
+body,button,input,select,textarea{ font-family:"Rubik",system-ui,sans-serif }
+h1,h2,h3,.brand,.brand span,.brand b,.brand-txt b,.brand-text b,.hero-title,.sk-scene text{ font-family:"Varela Round","Rubik",system-ui,sans-serif!important; font-weight:400!important; letter-spacing:0!important; font-style:normal!important }
+
+/* ---------- shared pieces of this design layer ---------- */
+.sk-scene{ position:relative; height:190px; margin:18px auto 4px; max-width:520px; pointer-events:none }
+.sk-scene svg{ width:100%; height:100%; display:block; overflow:visible }
+.sk-scene text{ font-family:var(--sk-display) }
+/* the top bar stays put: no hover jumps or sliding pieces in it */
+.sk-calm,.sk-calm *{ transition-property:background-color,color,border-color!important; transition-duration:.2s!important; animation:none!important }
+.sk-calm a:hover,.sk-calm button:hover{ transform:none!important }
+/* the settings menu */
+.sk-cfgw{ position:relative; display:inline-flex; flex:none }
+.sk-cfg{ display:inline-flex; align-items:center; gap:8px; height:42px; padding:0 14px; border-radius:14px; border:1.5px solid var(--sk-line); background:var(--sk-paper); color:var(--sk-ink); font:600 .92rem var(--sk-body); cursor:pointer }
+.sk-cfg:hover{ background:var(--sk-soft) }
+.sk-cfg:focus-visible{ outline:3px solid var(--sk-accent); outline-offset:2px }
+@media (max-width:640px){ .sk-cfg-t{ display:none } .sk-cfg{ width:42px; padding:0; justify-content:center } }
+.sk-panel{ position:absolute; top:calc(100% + 8px); inset-inline-end:0; z-index:1000; min-width:220px; padding:8px; border-radius:18px; background:var(--sk-paper); border:1.5px solid var(--sk-line); box-shadow:0 22px 40px -18px rgba(40,30,60,.35) }
+.sk-panel[hidden]{ display:none }
+.sk-row{ display:flex; align-items:center; justify-content:space-between; gap:14px; padding:8px 10px; border-radius:12px; color:var(--sk-ink); font:600 .92rem var(--sk-body) }
+.sk-row:hover{ background:var(--sk-soft) }
+.sk-row > :not(.sk-l){ flex:none; transform:none!important }
+.sk-bgfx{ position:fixed; inset:0; z-index:-1; pointer-events:none; overflow:hidden }
+.sk-bgfx i{ position:absolute; font-style:normal; font-size:24px; opacity:.2; animation:sk-drift 46s linear infinite }
+.sk-bgfx i:nth-child(1){ top:16%; animation-delay:-6s } .sk-bgfx i:nth-child(2){ top:48%; animation-duration:58s; animation-delay:-30s; font-size:18px } .sk-bgfx i:nth-child(3){ top:78%; animation-duration:52s; animation-delay:-18s } .sk-bgfx i:nth-child(4){ top:32%; animation-duration:64s; animation-delay:-44s; font-size:16px }
+@keyframes sk-drift{ from{ left:104%; transform:translateY(0) rotate(0) } 50%{ transform:translateY(-40px) rotate(14deg) } to{ left:-6%; transform:translateY(0) rotate(0) } }
+@media (prefers-reduced-motion:reduce){ .sk-scene *,.sk-bgfx i{ animation:none!important } }
+html.nk-still .sk-scene *,html.nk-still .sk-bgfx i{ animation:none!important }
