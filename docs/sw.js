@@ -1,5 +1,5 @@
 /* Service worker: makes the site an installable app that also opens offline. */
-const VERSION = 'LeakLens-v5';
+const VERSION = 'LeakLens-v6';
 const SHELL = ["index.html", "theme.css", "theme.js", "noya-kit.js", "favicon.png", "noya-app.js", "faq.js", "manifest.webmanifest", "icons/icon-192.png"];
 
 self.addEventListener('install', (e) => {
