@@ -75,3 +75,7 @@ nav[aria-label="Main"]{ position:sticky!important; top:0; z-index:60 }
 nav[aria-label="Main"] > .wrap{ position:relative }
 nav[aria-label="Main"] .navlinks a{ transform:none!important; transition:background-color .2s ease,color .2s ease!important }
 @media (min-width:900px){ nav[aria-label="Main"] .navlinks{ position:absolute!important; left:50%; top:50%; transform:translate(-50%,-50%)!important; margin:0!important } }
+
+/* accessibility button: soft pastel in this site's own colors */
+.nk-tab{background:linear-gradient(135deg,#C6EFDB,#D5E3FF)!important;color:#3A3345!important;border-color:#fff!important;box-shadow:0 10px 24px rgba(58,51,69,.16)!important}
+html[data-theme="dark"] body .nk-tab{background:linear-gradient(135deg,#C6EFDB,#D5E3FF)!important;color:#3A3345!important;border-color:rgba(255,255,255,.55)!important;filter:brightness(.9)}

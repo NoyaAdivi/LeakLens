@@ -4,7 +4,7 @@
 
 <p align="center"><a href="README.he.md"><img src="docs/readme/lang-he.svg" height="44" alt="לגרסה בעברית"></a></p>
 
-<p align="center" id="sk-design"><b>🎨 <a href="docs/theme.css">Its own design</a>:</b> a safe vault: mint, slate blue and lemon, a padlock that snaps shut, hash letters streaming past, a strength meter and a shield.<br>The menu sits in the middle of the top bar and never moves, next to plain language and dark mode buttons.</p>
+<p align="center" id="sk-design"><b>🎨 <a href="docs/theme.css">Its own design</a>:</b> a safe vault: mint, slate blue and lemon, a padlock that snaps shut, hash letters streaming past, a strength meter and a shield.<br>The menu sits in the middle of the top bar and never moves, next to plain language and dark mode buttons. The draggable accessibility button wears the same soft pastels.</p>
 
 <p align="center">
   <a href="https://noyaadivi.github.io/LeakLens/"><img src="https://img.shields.io/badge/Live_playground-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="Live playground"></a>
@@ -172,7 +172,7 @@ curl -X POST http://localhost:8000/v1/check \
   </tr>
   <tr valign="top">
     <td width="50%"><p><b>🕵️ Animated leak check</b></p>Press <b>Check leaks privately</b> and watch the 5-character SHA-1 prefix travel to HIBP and hundreds of padded matches come back, then your browser finds yours locally.</td>
-    <td width="50%"><p><b>🛡️ Privacy extras</b></p>Auto-clear after 60 seconds, Caps Lock warning, <kbd>/</kbd> and <kbd>Esc</kbd> shortcuts, dark mode, Hebrew and English, and a draggable accessibility menu.</td>
+    <td width="50%"><p><b>🛡️ Privacy extras</b></p>Auto-clear after 60 seconds, Caps Lock warning, <kbd>/</kbd> and <kbd>Esc</kbd> shortcuts, dark mode, Hebrew by default with English one tap away, and a draggable accessibility menu.</td>
   </tr>
 </table>
 

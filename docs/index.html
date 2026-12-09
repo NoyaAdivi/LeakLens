@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -636,8 +636,8 @@ lkS:'האם הסיסמה הזו נחשפה בדליפת מידע אמיתית? �
 arT:'כמה זמן עד שיפרצו אותה?',arP:'ארבעה סוגי תוקפים מנסים לנחש את הסיסמה. כל אחד רץ לעבר הדגל. מי שמגיע אליו פורץ אותה תוך פחות משנה.',
 ar1:'כל מסלול הוא תוקף אחר',ar2:'הדגל = שנה של ניחושים',ar3:'הגיע לדגל = נפרצה',ar4:'נעצר באמצע = מוגנת',
 arGate:'קודם מקלידים סיסמה במעבדה, ואז המרוץ מתחיל לבד.',arGateBtn:'🔍 למעבדה'});
-let lang='en';
-try{const q=new URLSearchParams(location.search).get('lang');lang=q||localStorage.getItem('leaklens-lang')||(navigator.language||'').slice(0,2)}catch(e){}
+let lang='he';
+try{const q=new URLSearchParams(location.search).get('lang');lang=q||localStorage.getItem('leaklens-lang')||'he'}catch(e){}
 if(lang!=='he')lang='en';
 const t=k=>T[lang][k];
 function applyLang(){
