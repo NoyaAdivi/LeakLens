@@ -77,5 +77,13 @@ nav[aria-label="Main"] .navlinks a{ transform:none!important; transition:backgro
 @media (min-width:900px){ nav[aria-label="Main"] .navlinks{ position:absolute!important; left:50%; top:50%; transform:translate(-50%,-50%)!important; margin:0!important } }
 
 /* accessibility button: soft pastel in this site's own colors */
-.nk-tab{background:linear-gradient(135deg,#C6EFDB,#D5E3FF)!important;color:#3A3345!important;border-color:#fff!important;box-shadow:0 10px 24px rgba(58,51,69,.16)!important}
-html[data-theme="dark"] body .nk-tab{background:linear-gradient(135deg,#C6EFDB,#D5E3FF)!important;color:#3A3345!important;border-color:rgba(255,255,255,.55)!important;filter:brightness(.9)}
+.nk-tab{background:#C6EFDB!important;color:#3A3345!important;border-color:#fff!important;box-shadow:0 10px 24px rgba(58,51,69,.16)!important}
+html[data-theme="dark"] body .nk-tab{background:#C6EFDB!important;color:#3A3345!important;border-color:rgba(255,255,255,.55)!important;filter:brightness(.9)}
+
+/* polish: soft single-color buttons and readable text */
+.na-chip[aria-pressed=true]{background:#C6EFDB!important;color:#3A3345!important;border-color:transparent!important;box-shadow:0 6px 16px rgba(58,51,69,.12)!important}
+html:not([data-theme="dark"]) div.card div.toolsrow span.local{color:rgb(43,110,84)!important}
+html:not([data-theme="dark"]) div.toolsrow span.local span{color:rgb(43,110,84)!important}
+#gateTry{background:#C6EFDB!important;color:#1F4A3A!important;border-color:transparent!important}
+html[data-theme="dark"] #gateTry{background:#2B4A3E!important;color:#D6F5E6!important}
+.track{background:var(--surface2)!important}
