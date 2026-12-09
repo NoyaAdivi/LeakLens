@@ -14,9 +14,9 @@
 
 <p align="center">
   <a href="https://github.com/NoyaAdivi/LeakLens/actions/workflows/tests.yml"><img src="https://github.com/NoyaAdivi/LeakLens/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/LeakLens?color=DAD5FF&labelColor=5548C8" alt="License"></a>
-  <a href="https://github.com/NoyaAdivi/LeakLens/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/LeakLens?color=FFD5C9&labelColor=A8483A" alt="Last commit"></a>
-  <a href="https://github.com/NoyaAdivi/LeakLens"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/LeakLens?color=D9F3E7&labelColor=1F7350" alt="Top language"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/LeakLens?color=DDF6EA&labelColor=22325A" alt="License"></a>
+  <a href="https://github.com/NoyaAdivi/LeakLens/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/LeakLens?color=DDF6EA&labelColor=22325A" alt="Last commit"></a>
+  <a href="https://github.com/NoyaAdivi/LeakLens"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/LeakLens?color=DDF6EA&labelColor=22325A" alt="Top language"></a>
 </p>
 
 <h3 align="center">See your password the way a hacker does.</h3>

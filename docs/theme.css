@@ -87,3 +87,8 @@ html:not([data-theme="dark"]) div.toolsrow span.local span{color:rgb(43,110,84)!
 #gateTry{background:#C6EFDB!important;color:#1F4A3A!important;border-color:transparent!important}
 html[data-theme="dark"] #gateTry{background:#2B4A3E!important;color:#D6F5E6!important}
 .track{background:var(--surface2)!important}
+
+/* polish 2 */
+html:not([data-theme="dark"]) .na-eye,html:not([data-theme="dark"]) .na-tag{color:#22325A!important}
+.to-top,.na-top{background:#DDF6EA!important;color:#22325A!important;border-color:transparent!important}
+#arGate a.btn.sm{background:#DDF6EA!important;color:#1F4A3A!important;border-color:transparent!important}
