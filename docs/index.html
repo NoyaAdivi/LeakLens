@@ -295,7 +295,7 @@ html[dir=rtl] .steps li{padding:7px 7px 7px 16px}
 .what{display:flex;gap:10px;align-items:flex-start;background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:0 0 20px;color:var(--muted);font-size:.97rem}
 .what b{flex:none}
 .results.locked .panel{display:none}
-.results.locked .rtabs button{opacity:.5;pointer-events:none}
+.results.locked .rtabs button{background:transparent;box-shadow:none}.results.locked .rtabs em{opacity:.5}
 .gate{display:none;text-align:center;padding:44px 24px 48px}
 .results.locked .gate{display:block}
 .gate-ic{font-size:3rem;width:88px;height:88px;margin:0 auto 12px;display:grid;place-items:center;border-radius:28px;background:linear-gradient(135deg,var(--peach),var(--lav),var(--mint));animation:float 4s ease-in-out infinite}
@@ -760,7 +760,7 @@ const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&q
 
 /* ---------- result tabs ---------- */
 function showTab(k){$$('.rtabs [role=tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===k));$$('.panel').forEach(p=>p.hidden=p.dataset.panel!==k)}
-$$('.rtabs [role=tab]').forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+$$('.rtabs [role=tab]').forEach(b=>b.onclick=()=>{showTab(b.dataset.tab);if($('#results').classList.contains('locked')){const i=$('#pw');i.focus({preventScroll:true});i.scrollIntoView({behavior:'smooth',block:'center'})}});
 $('.rtabs').addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const B=$$('.rtabs [role=tab]'),i=B.findIndex(b=>b.getAttribute('aria-selected')==='true');const d=(e.key==='ArrowRight')===(root.dir==='rtl')?-1:1;const n=B[(i+d+B.length)%B.length];showTab(n.dataset.tab);n.focus()});
 $('#gateTry').onclick=()=>{pw.value='Summer2024!';update();showTab('xray');pw.focus({preventScroll:true})};
 
