@@ -28,6 +28,9 @@
   הסיסמה לא נשמרת, לא נרשמת ביומן ולא נשלחת לשום מקום. רק 5 תווים מה־hash שלה יוצאים מהשרת.
 </p>
 
+<!-- new -->
+<p align="center"><a href="https://noyaadivi.github.io/LeakLens/?lang=he"><b>✨ חדש:</b></a> 🎮 דו־קרב סיסמאות: מי מחזיקה יותר זמן?</p>
+
 <table align="center">
   <tr>
     <td align="center" width="25%"><a href="#-how-your-password-stays-private"><b>🔐 5 תווים</b></a><br><sub>זה כל מה שיוצא</sub></td>

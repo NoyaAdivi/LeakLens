@@ -329,6 +329,7 @@ html,body{max-width:100%;overflow-x:hidden;overflow-x:clip;overscroll-behavior-x
 </style>
 <link rel="stylesheet" href="theme.css">
   <link rel="stylesheet" href="nbar.css?v=13">
+  <link rel="stylesheet" href="play.css?v=1">
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -945,13 +946,16 @@ let lens=null;
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 $$('.rv').forEach(el=>io.observe(el));
 
+window.LeakLens={analyze,fmtTime,rnd,confetti,T}; // for duel.js
 applyLang();spin();
 })();
 </script>
 <script src="noya-kit.js" data-theme-btn="#themeBtn" defer></script>
   <script src="faq.js" defer></script>
   <script src="noya-app.js" data-sw="sw.js" data-repo="https://github.com/NoyaAdivi/LeakLens" data-replace="#faq" data-scroll="off" defer></script>
+<script src="duel.js" defer></script>
 <script src="theme.js" defer></script>
 <script src="nbar.js?v=7" defer></script>
+<script src="play.js?v=1" data-kind="toss" data-items="🔑,🔒,🗝️,🛡️" defer></script>
 </body>
 </html>

@@ -26,6 +26,9 @@
   Your password is never stored, never logged and never sent anywhere. Only 5 characters of its hash leave the server.
 </p>
 
+<!-- new -->
+<p align="center"><a href="https://noyaadivi.github.io/LeakLens/"><b>✨ New:</b></a> 🎮 Password duel: which one holds longer?</p>
+
 <table align="center">
   <tr>
     <td align="center" width="25%"><a href="#-how-your-password-stays-private"><b>🔐 5 chars</b></a><br><sub>the only thing that leaves</sub></td>

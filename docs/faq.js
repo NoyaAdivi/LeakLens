@@ -27,6 +27,7 @@ window.NOYA_FAQ = {
   }
  ],
  "items": [
+  {"t": "tools", "he": ["איך משחקים בדו־קרב סיסמאות?", "בכל סיבוב מופיעות שתי סיסמאות שהמציא האתר, ובוחרים איזו מהן חזקה יותר. אחרי הבחירה רואים כמה זמן כל אחת מחזיקה ולמה. יש שלושה חיים, והשיא נשמר בדפדפן."], "en": ["How does the password duel work?", "Every round shows two passwords the site made up, and you pick the stronger one. Then you see how long each one holds and why. You have three lives, and your best score stays in the browser."]},
   {
    "t": "safe",
    "he": [
